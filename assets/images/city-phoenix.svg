@@ -1,0 +1,28 @@
+<svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="sunGradient" cx="50%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="200" fill="#87CEEB"/>
+  <!-- Sun -->
+  <circle cx="350" cy="50" r="30" fill="url(#sunGradient)"/>
+  <!-- Cactus -->
+  <line x1="80" y1="200" x2="80" y2="120" stroke="#228B22" stroke-width="6"/>
+  <circle cx="70" cy="115" r="15" fill="#32CD32"/>
+  <circle cx="90" cy="115" r="15" fill="#32CD32"/>
+  <circle cx="80" cy="105" r="12" fill="#32CD32"/>
+  <line x1="200" y1="200" x2="200" y2="140" stroke="#228B22" stroke-width="6"/>
+  <circle cx="190" cy="135" r="15" fill="#32CD32"/>
+  <circle cx="210" cy="135" r="15" fill="#32CD32"/>
+  <circle cx="200" cy="125" r="12" fill="#32CD32"/>
+  <!-- Desert buildings -->
+  <rect x="120" y="130" width="15" height="40" fill="#8B4513"/>
+  <rect x="145" y="120" width="15" height="50" fill="#A0522D"/>
+  <rect x="170" y="110" width="15" height="60" fill="#CD853F"/>
+  <rect x="240" y="125" width="15" height="45" fill="#8B4513"/>
+  <rect x="265" y="115" width="15" height="55" fill="#A0522D"/>
+  <rect x="290" y="105" width="15" height="65" fill="#CD853F"/>
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">PHOENIX</text>
+</svg>

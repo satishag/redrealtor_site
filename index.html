@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate, Homes for Sale, Apartments & Houses for Rent - Realtor.com</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/images/realtor_favicon.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-left">
+                        <a href="/" class="logo">
+                            <img src="assets/images/realtor-logo.svg" alt="Realtor.com" class="logo-img">
+                        </a>
+                    </div>
+                    <div class="header-center">
+                        <nav class="main-nav">
+                            <ul>
+                                <li><a href="#" class="nav-link active">Buy</a></li>
+                                <li><a href="#" class="nav-link">Rent</a></li>
+                                <li><a href="#" class="nav-link">Sell</a></li>
+                                <li><a href="#" class="nav-link">Home Loans</a></li>
+                                <li><a href="#" class="nav-link">Agent Finder</a></li>
+                                <li><a href="#" class="nav-link">My Home</a></li>
+                                <li><a href="#" class="nav-link">News & Insights</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="header-right">
+                        <div class="header-actions">
+                            <button class="btn-link">Manage Rentals</button>
+                            <button class="btn-link">Advertise</button>
+                            <button class="btn-secondary">Sign In</button>
+                            <button class="btn-primary">Join</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="assets/images/herosection.jpg" alt="Beautiful home background" class="hero-bg-image">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-search">
+                    <div class="hero-tabs">
+                        <button class="hero-tab active" data-tab="buy">Buy</button>
+                        <button class="hero-tab" data-tab="rent">Rent</button>
+                        <button class="hero-tab" data-tab="sell">Sell</button>
+                        <button class="hero-tab" data-tab="loans">Home Loans</button>
+                        <button class="hero-tab" data-tab="agents">Agent Finder</button>
+                        <button class="hero-tab" data-tab="home">My Home</button>
+                    </div>
+
+                    <div class="hero-search-form">
+                        <div class="search-input-container">
+                            <input type="text" placeholder="" class="hero-search-input">
+                            <button class="search-location-btn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <button class="hero-search-btn">Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse Homes Section -->
+    <section class="browse-homes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Browse Homes from Kirkland</h2>
+            </div>
+            <div class="homes-categories">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/newlistings.webp" alt="New Listings">
+                        <h3 class="category-title">New Listings</h3>
+                        <div class="category-count">247</div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/pricereduced.jpg" alt="Price Reduced">
+                        <h3 class="category-title">Price Reduced</h3>
+                        <div class="category-count">89</div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/openhouses.webp" alt="Open Houses">
+                        <h3 class="category-title">Open Houses</h3>
+                        <div class="category-count">34</div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/recentlysold.webp" alt="Recently Sold">
+                        <h3 class="category-title">Recently Sold</h3>
+                        <div class="category-count">156</div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/newconstruction.jpg" alt="New Construction">
+                        <h3 class="category-title">New Construction</h3>
+                        <div class="category-count">42</div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/newhomecommunities.jpg" alt="New Home Communities">
+                        <h3 class="category-title">New Home Communities</h3>
+                        <div class="category-count">18</div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/land.webp" alt="Land">
+                        <h3 class="category-title">Land</h3>
+                        <div class="category-count">73</div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="assets/images/foreclosures.webp" alt="Foreclosures">
+                        <h3 class="category-title">Foreclosures</h3>
+                        <div class="category-count">12</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agents Section -->
+    <section class="agents-section">
+        <div class="container">
+            <div class="agents-content">
+                <div class="agents-text">
+                    <h2>Find Your Perfect Agent</h2>
+                    <p>Connect with experienced local real estate agents who know the Kirkland market inside and out. Get personalized service and expert guidance for buying or selling your home.</p>
+                    <button class="btn-primary compare-btn">Compare Agents</button>
+                </div>
+                <div class="agents-grid">
+                    <div class="agent-card">
+                        <div class="agent-image">
+                            <img src="assets/images/agent1.jpg" alt="Agent 1">
+                        </div>
+                        <div class="agent-info">
+                            <h3>Sarah Johnson</h3>
+                            <p>Seattle, WA</p>
+                            <span class="license">License #123456</span>
+                        </div>
+                    </div>
+
+                    <div class="agent-card">
+                        <div class="agent-image">
+                            <img src="assets/images/agent2.jpg" alt="Agent 2">
+                        </div>
+                        <div class="agent-info">
+                            <h3>Michael Chen</h3>
+                            <p>San Francisco, CA</p>
+                            <span class="license">License #234567</span>
+                        </div>
+                    </div>
+
+                    <div class="agent-card">
+                        <div class="agent-image">
+                            <img src="assets/images/agent3.jpg" alt="Agent 3">
+                        </div>
+                        <div class="agent-info">
+                            <h3>Emily Davis</h3>
+                            <p>Austin, TX</p>
+                            <span class="license">License #345678</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discover How We Can Help Section -->
+    <section class="help-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Discover How We Can Help</h2>
+            </div>
+
+            <!-- Help Tabs -->
+            <div class="help-tabs">
+                <button class="help-tab active" data-tab="buying">
+                    <span class="tab-icon">🏠</span>
+                    Buying
+                </button>
+                <button class="help-tab" data-tab="renting">
+                    <span class="tab-icon">🔑</span>
+                    Renting
+                </button>
+                <button class="help-tab" data-tab="selling">
+                    <span class="tab-icon">💰</span>
+                    Selling
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="help-content">
+                <!-- Buying Tab Content -->
+                <div class="help-tab-content active" id="buying-content">
+                    <div class="help-grid">
+                        <div class="help-box">
+                            <div class="help-icon">🏠</div>
+                            <h3>Find Your Dream Home</h3>
+                            <p>Search millions of homes with advanced filters and virtual tours to find the perfect property.</p>
+                            <a href="#" class="btn-secondary small">Search Homes</a>
+                        </div>
+                        <div class="help-box">
+                            <div class="help-icon">💳</div>
+                            <h3>Mortgage Calculator</h3>
+                            <p>Calculate your monthly payments and get pre-approved to strengthen your offer.</p>
+                            <a href="#" class="btn-secondary small">Calculate</a>
+                        </div>
+                        <div class="help-box">
+                            <div class="help-icon">📊</div>
+                            <h3>Market Insights</h3>
+                            <p>Get real-time market data and trends to make informed buying decisions.</p>
+                            <a href="#" class="btn-secondary small">View Trends</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Renting Tab Content -->
+                <div class="help-tab-content" id="renting-content">
+                    <div class="help-grid">
+                        <div class="help-box">
+                            <div class="help-icon">🏢</div>
+                            <h3>Find Your Rental</h3>
+                            <p>Browse thousands of apartments and houses for rent in your desired location.</p>
+                            <a href="#" class="btn-secondary small">Browse Rentals</a>
+                        </div>
+                        <div class="help-box">
+                            <div class="help-icon">📋</div>
+                            <h3>Rental Applications</h3>
+                            <p>Learn about the rental application process and what landlords look for.</p>
+                            <a href="#" class="btn-secondary small">Learn More</a>
+                        </div>
+                        <div class="help-box">
+                            <div class="help-icon">🛡️</div>
+                            <h3>Tenant Rights</h3>
+                            <p>Understand your rights as a tenant and local rental laws and regulations.</p>
+                            <a href="#" class="btn-secondary small">View Guide</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Selling Tab Content -->
+                <div class="help-tab-content" id="selling-content">
+                    <div class="help-grid">
+                        <div class="help-box">
+                            <div class="help-icon">📊</div>
+                            <h3>Home Valuation</h3>
+                            <p>Get a free home valuation to understand your property's market value.</p>
+                            <a href="#" class="btn-secondary small">Get Estimate</a>
+                        </div>
+                        <div class="help-box">
+                            <div class="help-icon">📸</div>
+                            <h3>Professional Photos</h3>
+                            <p>Learn how professional photography can help sell your home faster.</p>
+                            <a href="#" class="btn-secondary small">Photo Tips</a>
+                        </div>
+                        <div class="help-box">
+                            <div class="help-icon">📈</div>
+                            <h3>Market Your Home</h3>
+                            <p>Discover effective marketing strategies to attract serious buyers.</p>
+                            <a href="#" class="btn-secondary small">Marketing Guide</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Neighborhoods Section -->
+    <section class="neighborhoods-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recommended Neighborhoods</h2>
+            </div>
+
+            <div class="neighborhoods-grid">
+                <div class="neighborhood-card">
+                    <div class="neighborhood-map">
+                        <img src="assets/images/capitolhill.jpg" alt="Map of Capitol Hill">
+                    </div>
+                    <div class="neighborhood-info">
+                        <h3>Capitol Hill</h3>
+                        <div class="neighborhood-stats">
+                            <span class="listings">247 homes for sale</span>
+                            <span class="price">$1,250,000 median</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="neighborhood-card">
+                    <div class="neighborhood-map">
+                        <img src="assets/images/ballard.jpg" alt="Map of Ballard">
+                    </div>
+                    <div class="neighborhood-info">
+                        <h3>Ballard</h3>
+                        <div class="neighborhood-stats">
+                            <span class="listings">189 homes for sale</span>
+                            <span class="price">$950,000 median</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="neighborhood-card">
+                    <div class="neighborhood-map">
+                        <img src="assets/images/fremont.jpg" alt="Map of Fremont">
+                    </div>
+                    <div class="neighborhood-info">
+                        <h3>Fremont</h3>
+                        <div class="neighborhood-stats">
+                            <span class="listings">156 homes for sale</span>
+                            <span class="price">$875,000 median</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="neighborhood-card">
+                    <div class="neighborhood-map">
+                        <img src="assets/images/wallingford.jpg" alt="Map of Wallingford">
+                    </div>
+                    <div class="neighborhood-info">
+                        <h3>Wallingford</h3>
+                        <div class="neighborhood-stats">
+                            <span class="listings">134 homes for sale</span>
+                            <span class="price">$780,000 median</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updates Section -->
+    <section class="updates-section">
+        <div class="container">
+            <div class="updates-content">
+                <h2>Latest Updates on Real Estate</h2>
+                <p>Stay informed with the most recent market trends, housing data, and real estate insights to help you make smart decisions.</p>
+                <a href="#" class="btn-secondary">Read Latest News</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Featured Homes -->
+        <section class="featured-homes">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured homes for sale</h2>
+                    <a href="#" class="see-all-link">See all homes</a>
+                </div>
+                <div class="carousel-container">
+                    <div class="home-card">
+                        <div class="home-image">
+                            <img src="assets/images/featured1.jpg" alt="Home for sale">
+                            <div class="home-status">For Sale</div>
+                        </div>
+                        <div class="home-info">
+                            <div class="home-price">$425,000</div>
+                            <div class="home-details">3 beds • 2 baths • 1,850 sqft</div>
+                            <div class="home-address">123 Main St, Anytown, USA</div>
+                            <div class="home-agent">Listed by John Smith</div>
+                        </div>
+                    </div>
+
+                    <div class="home-card">
+                        <div class="home-image">
+                            <img src="assets/images/featured2.webp" alt="Home for sale">
+                            <div class="home-status">For Sale</div>
+                        </div>
+                        <div class="home-info">
+                            <div class="home-price">$525,000</div>
+                            <div class="home-details">4 beds • 3 baths • 2,200 sqft</div>
+                            <div class="home-address">456 Oak Ave, Somewhere, USA</div>
+                            <div class="home-agent">Listed by Jane Doe</div>
+                        </div>
+                    </div>
+
+                    <div class="home-card">
+                        <div class="home-image">
+                            <img src="assets/images/featured3.webp" alt="Home for sale">
+                            <div class="home-status">For Sale</div>
+                        </div>
+                        <div class="home-info">
+                            <div class="home-price">$375,000</div>
+                            <div class="home-details">2 beds • 2 baths • 1,400 sqft</div>
+                            <div class="home-address">789 Pine Rd, Elsewhere, USA</div>
+                            <div class="home-agent">Listed by Bob Johnson</div>
+                        </div>
+                    </div>
+
+                    <div class="home-card">
+                        <div class="home-image">
+                            <img src="assets/images/featured4.jpg" alt="Home for sale">
+                            <div class="home-status">For Sale</div>
+                        </div>
+                        <div class="home-info">
+                            <div class="home-price">$650,000</div>
+                            <div class="home-details">5 beds • 4 baths • 3,000 sqft</div>
+                            <div class="home-address">321 Elm St, Nowhere, USA</div>
+                            <div class="home-agent">Listed by Sarah Wilson</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Local Market -->
+        <section class="local-market">
+            <div class="container">
+                <div class="market-content">
+                    <div class="market-info">
+                        <div class="city-selector">
+                            <select id="city-select" class="city-dropdown">
+                                <option value="seattle">Seattle, WA</option>
+                                <option value="bellevue">Bellevue, WA</option>
+                                <option value="kirkland">Kirkland, WA</option>
+                                <option value="redmond">Redmond, WA</option>
+                                <option value="renton">Renton, WA</option>
+                            </select>
+                        </div>
+                        <h2>Your local market</h2>
+                        <p>Get insights about your local real estate market</p>
+                        <button class="btn-primary market-btn">View market trends</button>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <div class="stat-value" id="median-price">+2.3%</div>
+                                <div class="stat-label">Median price</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value" id="days-market">28 days</div>
+                                <div class="stat-label">Avg. days on market</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value" id="inventory-change">3.2%</div>
+                                <div class="stat-label">Inventory change</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="market-chart">
+                        <div class="chart-placeholder" id="market-chart">
+                            <img src="assets/images/market_chart_new.jpg" alt="Market Chart">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Browse by City -->
+        <section class="browse-cities">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Browse homes by city</h2>
+                    <p>Find homes for sale and rent in popular cities across the US</p>
+                </div>
+                <div class="cities-grid">
+                    <div class="city-card">
+                        <img src="assets/images/newyork.jpg" alt="New York" class="city-image">
+                        <div class="city-overlay">
+                            <h3>New York, NY</h3>
+                            <p>12,345 homes</p>
+                        </div>
+                    </div>
+
+                    <div class="city-card">
+                        <img src="assets/images/losangeles.webp" alt="Los Angeles" class="city-image">
+                        <div class="city-overlay">
+                            <h3>Los Angeles, CA</h3>
+                            <p>9,876 homes</p>
+                        </div>
+                    </div>
+
+                    <div class="city-card">
+                        <img src="assets/images/chicago.webp" alt="Chicago" class="city-image">
+                        <div class="city-overlay">
+                            <h3>Chicago, IL</h3>
+                            <p>8,765 homes</p>
+                        </div>
+                    </div>
+
+                    <div class="city-card">
+                        <img src="assets/images/houston.jpg" alt="Houston" class="city-image">
+                        <div class="city-overlay">
+                            <h3>Houston, TX</h3>
+                            <p>7,654 homes</p>
+                        </div>
+                    </div>
+
+                    <div class="city-card">
+                        <img src="assets/images/phenoix.jpg" alt="Phoenix" class="city-image">
+                        <div class="city-overlay">
+                            <h3>Phoenix, AZ</h3>
+                            <p>6,543 homes</p>
+                        </div>
+                    </div>
+
+                    <div class="city-card">
+                        <img src="assets/images/philadelphia.jpg" alt="Philadelphia" class="city-image">
+                        <div class="city-overlay">
+                            <h3>Philadelphia, PA</h3>
+                            <p>5,432 homes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Real Estate</h4>
+                    <ul>
+                        <li><a href="#">Buy a Home</a></li>
+                        <li><a href="#">Rent a Home</a></li>
+                        <li><a href="#">Sell a Home</a></li>
+                        <li><a href="#">Mortgage Calculator</a></li>
+                        <li><a href="#">Home Values</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Rentals</h4>
+                    <ul>
+                        <li><a href="#">Apartments for Rent</a></li>
+                        <li><a href="#">Houses for Rent</a></li>
+                        <li><a href="#">Pet-Friendly Rentals</a></li>
+                        <li><a href="#">Senior Living</a></li>
+                        <li><a href="#">Student Housing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Mortgages</h4>
+                    <ul>
+                        <li><a href="#">Mortgage Rates</a></li>
+                        <li><a href="#">Mortgage Calculator</a></li>
+                        <li><a href="#">Refinance Rates</a></li>
+                        <li><a href="#">VA Loans</a></li>
+                        <li><a href="#">FHA Loans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Find Realtors</h4>
+                    <ul>
+                        <li><a href="#">Find an Agent</a></li>
+                        <li><a href="#">Real Estate Agents</a></li>
+                        <li><a href="#">Property Managers</a></li>
+                        <li><a href="#">Real Estate Apps</a></li>
+                        <li><a href="#">Real Estate Photography</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>News & Insights</h4>
+                    <ul>
+                        <li><a href="#">Market Trends</a></li>
+                        <li><a href="#">Housing Market</a></li>
+                        <li><a href="#">Real Estate News</a></li>
+                        <li><a href="#">Home Buying Tips</a></li>
+                        <li><a href="#">Investment</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <img src="assets/images/realtor-logo-footer.svg" alt="Realtor.com" class="footer-logo-img">
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                    <a href="#">Ad Choices</a>
+                    <a href="#">About Realtor.com</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2026 Realtor.com. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

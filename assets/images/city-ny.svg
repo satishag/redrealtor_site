@@ -1,0 +1,21 @@
+<svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#87CEEB"/>
+  <!-- Skyline silhouette -->
+  <path d="M0,200 L0,150 L20,140 L20,200 Z" fill="#333"/>
+  <path d="M25,200 L25,130 L45,120 L45,200 Z" fill="#444"/>
+  <path d="M50,200 L50,100 L70,90 L70,200 Z" fill="#555"/>
+  <path d="M75,200 L75,110 L95,100 L95,200 Z" fill="#333"/>
+  <path d="M100,200 L100,80 L120,70 L120,200 Z" fill="#666"/>
+  <path d="M125,200 L125,120 L145,110 L145,200 Z" fill="#444"/>
+  <path d="M150,200 L150,90 L170,80 L170,200 Z" fill="#555"/>
+  <path d="M175,200 L175,140 L195,130 L195,200 Z" fill="#333"/>
+  <path d="M200,200 L200,60 L220,50 L220,200 Z" fill="#777"/>
+  <path d="M225,200 L225,100 L245,90 L245,200 Z" fill="#444"/>
+  <path d="M250,200 L250,120 L270,110 L270,200 Z" fill="#555"/>
+  <path d="M275,200 L275,80 L295,70 L295,200 Z" fill="#666"/>
+  <path d="M300,200 L300,110 L320,100 L320,200 Z" fill="#333"/>
+  <path d="M325,200 L325,130 L345,120 L345,200 Z" fill="#444"/>
+  <path d="M350,200 L350,90 L370,80 L370,200 Z" fill="#555"/>
+  <path d="M375,200 L375,140 L395,130 L395,200 Z" fill="#333"/>
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">NEW YORK</text>
+</svg>

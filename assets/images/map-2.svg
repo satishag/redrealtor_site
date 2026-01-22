@@ -1,0 +1,20 @@
+<svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#e8f4fd"/>
+  <!-- Simplified map background -->
+  <rect x="0" y="0" width="400" height="200" fill="#e8f4fd"/>
+  <!-- Roads -->
+  <line x1="0" y1="120" x2="400" y2="120" stroke="#ffffff" stroke-width="8"/>
+  <line x1="150" y1="0" x2="150" y2="200" stroke="#ffffff" stroke-width="6"/>
+  <line x1="250" y1="0" x2="250" y2="200" stroke="#ffffff" stroke-width="4"/>
+  <!-- Water -->
+  <ellipse cx="320" cy="140" rx="50" ry="30" fill="#87CEEB"/>
+  <!-- Buildings -->
+  <rect x="60" y="90" width="20" height="30" fill="#cccccc"/>
+  <rect x="90" y="85" width="18" height="35" fill="#bbbbbb"/>
+  <rect x="120" y="80" width="22" height="40" fill="#aaaaaa"/>
+  <rect x="180" y="95" width="16" height="25" fill="#dddddd"/>
+  <!-- Location marker -->
+  <circle cx="280" cy="110" r="8" fill="#ff4444"/>
+  <circle cx="280" cy="100" r="4" fill="#ffffff"/>
+  <text x="280" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">Ballard</text>
+</svg>

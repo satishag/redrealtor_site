@@ -1,0 +1,21 @@
+<svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#E6E6FA"/>
+  <!-- Philadelphia skyline with Liberty Bell reference -->
+  <rect x="70" y="110" width="16" height="50" fill="#708090"/>
+  <rect x="92" y="100" width="16" height="60" fill="#778899"/>
+  <rect x="114" y="90" width="16" height="70" fill="#2F4F4F"/>
+  <rect x="136" y="120" width="16" height="40" fill="#708090"/>
+  <rect x="158" y="80" width="18" height="80" fill="#696969"/>
+  <rect x="180" y="105" width="16" height="55" fill="#778899"/>
+  <rect x="202" y="95" width="16" height="65" fill="#2F4F4F"/>
+  <rect x="224" y="115" width="16" height="45" fill="#708090"/>
+  <rect x="246" y="85" width="16" height="75" fill="#696969"/>
+  <rect x="268" y="100" width="16" height="60" fill="#778899"/>
+  <rect x="290" y="90" width="16" height="70" fill="#2F4F4F"/>
+  <rect x="312" y="110" width="16" height="50" fill="#708090"/>
+  <!-- Liberty Bell silhouette -->
+  <ellipse cx="350" cy="140" rx="15" ry="12" fill="#FFD700"/>
+  <line x1="335" y1="140" x2="365" y2="140" stroke="#B8860B" stroke-width="2"/>
+  <line x1="350" y1="128" x2="350" y2="152" stroke="#B8860B" stroke-width="2"/>
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">PHILADELPHIA</text>
+</svg>
