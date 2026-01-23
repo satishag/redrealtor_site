@@ -1104,7 +1104,7 @@ img {
 
 .map-content {
     position: relative;
-    height: calc(100% - 73px);
+    /*height: calc(100% - 73px);*/
 }
 
 .map-pin {
