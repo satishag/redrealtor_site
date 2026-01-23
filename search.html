@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - Homes for Sale - Realtor.com</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-left">
+                        <a href="/" class="logo">
+                            <img src="assets/images/realtor-logo.svg" alt="Realtor.com" class="logo-img">
+                        </a>
+                    </div>
+                    <div class="header-center">
+                        <nav class="main-nav">
+                            <ul>
+                                <li><a href="#" class="nav-link active">Buy</a></li>
+                                <li><a href="#" class="nav-link">Rent</a></li>
+                                <li><a href="#" class="nav-link">Sell</a></li>
+                                <li><a href="#" class="nav-link">Home Loans</a></li>
+                                <li><a href="#" class="nav-link">Agent Finder</a></li>
+                                <li><a href="#" class="nav-link">My Home</a></li>
+                                <li><a href="#" class="nav-link">News & Insights</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="header-right">
+                        <div class="header-actions">
+                            <button class="btn-link">Manage Rentals</button>
+                            <button class="btn-link">Advertise</button>
+                            <button class="btn-secondary">Sign In</button>
+                            <button class="btn-primary">Join</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Filters -->
+    <section class="search-filters">
+        <div class="container">
+            <div class="filters-bar">
+                <div class="search-input-group">
+                    <input type="text" placeholder="Enter a location" class="search-input" value="Seattle, WA">
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 21L16.5 16.5M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="filter-dropdowns">
+                    <select class="filter-select">
+                        <option value="">Price</option>
+                        <option value="0-200000">$0 - $200K</option>
+                        <option value="200000-400000">$200K - $400K</option>
+                        <option value="400000-600000">$400K - $600K</option>
+                        <option value="600000-800000">$600K - $800K</option>
+                        <option value="800000+">$800K+</option>
+                    </select>
+
+                    <select class="filter-select">
+                        <option value="">Beds</option>
+                        <option value="1">1+ bed</option>
+                        <option value="2">2+ beds</option>
+                        <option value="3">3+ beds</option>
+                        <option value="4">4+ beds</option>
+                        <option value="5">5+ beds</option>
+                    </select>
+
+                    <select class="filter-select">
+                        <option value="">Baths</option>
+                        <option value="1">1+ bath</option>
+                        <option value="2">2+ baths</option>
+                        <option value="3">3+ baths</option>
+                        <option value="4">4+ baths</option>
+                    </select>
+
+                    <select class="filter-select">
+                        <option value="">Property Type</option>
+                        <option value="house">House</option>
+                        <option value="condo">Condo</option>
+                        <option value="townhouse">Townhouse</option>
+                        <option value="land">Land</option>
+                    </select>
+
+                    <button class="btn-secondary more-filters">More Filters</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Results Layout -->
+    <section class="search-results">
+        <div class="results-container">
+            <!-- Left Side - Property Listings -->
+            <div class="results-listings">
+                <div class="results-header">
+                    <h2>247 homes for sale in Seattle, WA</h2>
+                    <div class="sort-options">
+                        <span>Sort by:</span>
+                        <select class="sort-select">
+                            <option value="relevance">Relevance</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="newest">Newest</option>
+                            <option value="sqft">Square Feet</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="property-cards">
+                    <!-- Property Card 1 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="assets/images/featured1.jpg" alt="Property">
+                            <div class="property-status">For Sale</div>
+                            <button class="favorite-btn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.84 4.61C20.3292 4.099 19.7228 3.69364 19.0653 3.41708C18.4078 3.14052 17.6163 3 16.815 3C16.0137 3 15.2222 3.14052 14.5647 3.41708C13.9072 3.69364 13.3008 4.099 12.79 4.61L12 5.4L11.21 4.61C10.6983 4.10254 10.0926 3.70032 9.43552 3.42544C8.77843 3.15056 7.98648 3.01111 7.18449 3.01111C6.3825 3.01111 5.59055 3.15056 4.93346 3.42544C4.27637 3.70032 3.6707 4.10254 3.159 4.61C2.6473 5.11746 2.24508 5.72313 1.9702 6.38022C1.69532 7.03731 1.55587 7.82926 1.55587 8.63125C1.55587 9.43324 1.69532 10.2252 1.9702 10.8823C2.24508 11.5394 2.6473 12.145 3.159 12.6525L4.91 14.4L12 21.48L19.09 14.4L20.84 12.6525C21.3527 12.145 21.7549 11.5394 22.0298 10.8823C22.3047 10.2252 22.4441 9.43324 22.4441 8.63125C22.4441 7.82926 22.3047 7.03731 22.0298 6.38022C21.7549 5.72313 21.3527 5.11746 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$425,000</div>
+                            <div class="property-details">3 beds • 2 baths • 1,850 sqft</div>
+                            <div class="property-address">123 Main St, Seattle, WA 98101</div>
+                            <div class="property-agent">Listed by John Smith • 2 days ago</div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 2 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="assets/images/featured2.webp" alt="Property">
+                            <div class="property-status">For Sale</div>
+                            <button class="favorite-btn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.84 4.61C20.3292 4.099 19.7228 3.69364 19.0653 3.41708C18.4078 3.14052 17.6163 3 16.815 3C16.0137 3 15.2222 3.14052 14.5647 3.41708C13.9072 3.69364 13.3008 4.099 12.79 4.61L12 5.4L11.21 4.61C10.6983 4.10254 10.0926 3.70032 9.43552 3.42544C8.77843 3.15056 7.98648 3.01111 7.18449 3.01111C6.3825 3.01111 5.59055 3.15056 4.93346 3.42544C4.27637 3.70032 3.6707 4.10254 3.159 4.61C2.6473 5.11746 2.24508 5.72313 1.9702 6.38022C1.69532 7.03731 1.55587 7.82926 1.55587 8.63125C1.55587 9.43324 1.69532 10.2252 1.9702 10.8823C2.24508 11.5394 2.6473 12.145 3.159 12.6525L4.91 14.4L12 21.48L19.09 14.4L20.84 12.6525C21.3527 12.145 21.7549 11.5394 22.0298 10.8823C22.3047 10.2252 22.4441 9.43324 22.4441 8.63125C22.4441 7.82926 22.3047 7.03731 22.0298 6.38022C21.7549 5.72313 21.3527 5.11746 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$525,000</div>
+                            <div class="property-details">4 beds • 3 baths • 2,200 sqft</div>
+                            <div class="property-address">456 Oak Ave, Bellevue, WA 98004</div>
+                            <div class="property-agent">Listed by Jane Doe • 1 week ago</div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 3 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="assets/images/featured3.webp" alt="Property">
+                            <div class="property-status">For Sale</div>
+                            <button class="favorite-btn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.84 4.61C20.3292 4.099 19.7228 3.69364 19.0653 3.41708C18.4078 3.14052 17.6163 3 16.815 3C16.0137 3 15.2222 3.14052 14.5647 3.41708C13.9072 3.69364 13.3008 4.099 12.79 4.61L12 5.4L11.21 4.61C10.6983 4.10254 10.0926 3.70032 9.43552 3.42544C8.77843 3.15056 7.98648 3.01111 7.18449 3.01111C6.3825 3.01111 5.59055 3.15056 4.93346 3.42544C4.27637 3.70032 3.6707 4.10254 3.159 4.61C2.6473 5.11746 2.24508 5.72313 1.9702 6.38022C1.69532 7.03731 1.55587 7.82926 1.55587 8.63125C1.55587 9.43324 1.69532 10.2252 1.9702 10.8823C2.24508 11.5394 2.6473 12.145 3.159 12.6525L4.91 14.4L12 21.48L19.09 14.4L20.84 12.6525C21.3527 12.145 21.7549 11.5394 22.0298 10.8823C22.3047 10.2252 22.4441 9.43324 22.4441 8.63125C22.4441 7.82926 22.3047 7.03731 22.0298 6.38022C21.7549 5.72313 21.3527 5.11746 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$375,000</div>
+                            <div class="property-details">2 beds • 2 baths • 1,400 sqft</div>
+                            <div class="property-address">789 Pine Rd, Kirkland, WA 98033</div>
+                            <div class="property-agent">Listed by Bob Johnson • 3 days ago</div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 4 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="assets/images/featured4.jpg" alt="Property">
+                            <div class="property-status">For Sale</div>
+                            <button class="favorite-btn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.84 4.61C20.3292 4.099 19.7228 3.69364 19.0653 3.41708C18.4078 3.14052 17.6163 3 16.815 3C16.0137 3 15.2222 3.14052 14.5647 3.41708C13.9072 3.69364 13.3008 4.099 12.79 4.61L12 5.4L11.21 4.61C10.6983 4.10254 10.0926 3.70032 9.43552 3.42544C8.77843 3.15056 7.98648 3.01111 7.18449 3.01111C6.3825 3.01111 5.59055 3.15056 4.93346 3.42544C4.27637 3.70032 3.6707 4.10254 3.159 4.61C2.6473 5.11746 2.24508 5.72313 1.9702 6.38022C1.69532 7.03731 1.55587 7.82926 1.55587 8.63125C1.55587 9.43324 1.69532 10.2252 1.9702 10.8823C2.24508 11.5394 2.6473 12.145 3.159 12.6525L4.91 14.4L12 21.48L19.09 14.4L20.84 12.6525C21.3527 12.145 21.7549 11.5394 22.0298 10.8823C22.3047 10.2252 22.4441 9.43324 22.4441 8.63125C22.4441 7.82926 22.3047 7.03731 22.0298 6.38022C21.7549 5.72313 21.3527 5.11746 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$650,000</div>
+                            <div class="property-details">5 beds • 4 baths • 3,000 sqft</div>
+                            <div class="property-address">321 Elm St, Redmond, WA 98052</div>
+                            <div class="property-agent">Listed by Sarah Wilson • 5 days ago</div>
+                        </div>
+                    </div>
+
+                    <!-- Add more property cards as needed -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="assets/images/newlistings.webp" alt="Property">
+                            <div class="property-status">For Sale</div>
+                            <button class="favorite-btn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.84 4.61C20.3292 4.099 19.7228 3.69364 19.0653 3.41708C18.4078 3.14052 17.6163 3 16.815 3C16.0137 3 15.2222 3.14052 14.5647 3.41708C13.9072 3.69364 13.3008 4.099 12.79 4.61L12 5.4L11.21 4.61C10.6983 4.10254 10.0926 3.70032 9.43552 3.42544C8.77843 3.15056 7.98648 3.01111 7.18449 3.01111C6.3825 3.01111 5.59055 3.15056 4.93346 3.42544C4.27637 3.70032 3.6707 4.10254 3.159 4.61C2.6473 5.11746 2.24508 5.72313 1.9702 6.38022C1.69532 7.03731 1.55587 7.82926 1.55587 8.63125C1.55587 9.43324 1.69532 10.2252 1.9702 10.8823C2.24508 11.5394 2.6473 12.145 3.159 12.6525L4.91 14.4L12 21.48L19.09 14.4L20.84 12.6525C21.3527 12.145 21.7549 11.5394 22.0298 10.8823C22.3047 10.2252 22.4441 9.43324 22.4441 8.63125C22.4441 7.82926 22.3047 7.03731 22.0298 6.38022C21.7549 5.72313 21.3527 5.11746 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$485,000</div>
+                            <div class="property-details">3 beds • 2.5 baths • 1,950 sqft</div>
+                            <div class="property-address">654 Maple St, Seattle, WA 98102</div>
+                            <div class="property-agent">Listed by Mike Davis • 1 day ago</div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="assets/images/pricereduced.jpg" alt="Property">
+                            <div class="property-status">Price Reduced</div>
+                            <button class="favorite-btn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.84 4.61C20.3292 4.099 19.7228 3.69364 19.0653 3.41708C18.4078 3.14052 17.6163 3 16.815 3C16.0137 3 15.2222 3.14052 14.5647 3.41708C13.9072 3.69364 13.3008 4.099 12.79 4.61L12 5.4L11.21 4.61C10.6983 4.10254 10.0926 3.70032 9.43552 3.42544C8.77843 3.15056 7.98648 3.01111 7.18449 3.01111C6.3825 3.01111 5.59055 3.15056 4.93346 3.42544C4.27637 3.70032 3.6707 4.10254 3.159 4.61C2.6473 5.11746 2.24508 5.72313 1.9702 6.38022C1.69532 7.03731 1.55587 7.82926 1.55587 8.63125C1.55587 9.43324 1.69532 10.2252 1.9702 10.8823C2.24508 11.5394 2.6473 12.145 3.159 12.6525L4.91 14.4L12 21.48L19.09 14.4L20.84 12.6525C21.3527 12.145 21.7549 11.5394 22.0298 10.8823C22.3047 10.2252 22.4441 9.43324 22.4441 8.63125C22.4441 7.82926 22.3047 7.03731 22.0298 6.38022C21.7549 5.72313 21.3527 5.11746 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$395,000</div>
+                            <div class="property-details">2 beds • 2 baths • 1,350 sqft</div>
+                            <div class="property-address">987 Cedar Ave, Bellevue, WA 98005</div>
+                            <div class="property-agent">Listed by Lisa Brown • 4 days ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="load-more">
+                    <button class="btn-primary">Load More Properties</button>
+                </div>
+            </div>
+
+            <!-- Right Side - Map -->
+            <div class="results-map">
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <div class="map-header">
+                            <div class="map-controls">
+                                <button class="map-control-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 5.02944 7.02944 1 12 1C16.9706 1 21 5.02944 21 10Z" stroke="currentColor" stroke-width="2"/>
+                                        <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </button>
+                                <button class="map-control-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M15 3H21V9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 21H3V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M21 3L14 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M3 21L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="map-content">
+                            <img src="assets/images/google-map-sample.svg" alt="Google Maps View" class="google-map-image">
+                            <!-- Map pins representing properties -->
+                            <div class="map-pin" style="top: 30%; left: 25%;">$425K</div>
+                            <div class="map-pin" style="top: 45%; left: 40%;">$525K</div>
+                            <div class="map-pin" style="top: 60%; left: 35%;">$375K</div>
+                            <div class="map-pin" style="top: 25%; left: 55%;">$650K</div>
+                            <div class="map-pin" style="top: 50%; left: 70%;">$485K</div>
+                            <div class="map-pin" style="top: 35%; left: 15%;">$395K</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!-- Creating a Google Maps-style SVG that looks like a real map -->
+<svg width="500" height="400" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Define gradients for realistic map appearance -->
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#B3D9FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#87CEEB;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="parkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#90EE90;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#32CD32;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Define filters for shadows and textures -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background - land area -->
+  <rect width="500" height="400" fill="#F5F5DC"/>
+
+  <!-- Water bodies - lakes and rivers -->
+  <ellipse cx="150" cy="120" rx="80" ry="40" fill="url(#waterGradient)" filter="url(#shadow)"/>
+  <path d="M 350 200 Q 380 180 400 200 Q 420 220 400 240 Q 380 260 350 240 Q 330 220 350 200" fill="url(#waterGradient)" filter="url(#shadow)"/>
+
+  <!-- Parks and green spaces -->
+  <rect x="200" y="50" width="60" height="40" fill="url(#parkGradient)" filter="url(#shadow)"/>
+  <rect x="80" y="250" width="70" height="50" fill="url(#parkGradient)" filter="url(#shadow)"/>
+
+  <!-- Major highways (thick gray lines) -->
+  <line x1="0" y1="180" x2="500" y2="180" stroke="#E0E0E0" stroke-width="12" stroke-linecap="round"/>
+  <line x1="0" y1="220" x2="500" y2="220" stroke="#E0E0E0" stroke-width="12" stroke-linecap="round"/>
+  <line x1="250" y1="0" x2="250" y2="400" stroke="#E0E0E0" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Primary roads (medium gray lines) -->
+  <line x1="0" y1="140" x2="500" y2="140" stroke="#F0F0F0" stroke-width="8" stroke-linecap="round"/>
+  <line x1="0" y1="260" x2="500" y2="260" stroke="#F0F0F0" stroke-width="8" stroke-linecap="round"/>
+  <line x1="120" y1="0" x2="120" y2="400" stroke="#F0F0F0" stroke-width="7" stroke-linecap="round"/>
+  <line x1="380" y1="0" x2="380" y2="400" stroke="#F0F0F0" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Secondary roads (thin white lines) -->
+  <line x1="0" y1="100" x2="500" y2="100" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="0" y1="300" x2="500" y2="300" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="60" y1="0" x2="60" y2="400" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="190" y1="0" x2="190" y2="400" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="310" y1="0" x2="310" y2="400" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="440" y1="0" x2="440" y2="400" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Local streets (dashed lines) -->
+  <line x1="0" y1="60" x2="500" y2="60" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="0" y1="340" x2="500" y2="340" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5,5"/>
+
+  <!-- Buildings - various sizes and colors -->
+  <rect x="40" y="30" width="25" height="30" fill="#8B7355" filter="url(#shadow)"/>
+  <rect x="75" y="35" width="20" height="25" fill="#696969" filter="url(#shadow)"/>
+  <rect x="105" y="25" width="30" height="35" fill="#2C3E50" filter="url(#shadow)"/>
+  <rect x="145" y="40" width="18" height="20" fill="#8B4513" filter="url(#shadow)"/>
+  <rect x="170" y="28" width="22" height="32" fill="#696969" filter="url(#shadow)"/>
+
+  <rect x="280" y="45" width="28" height="25" fill="#8B7355" filter="url(#shadow)"/>
+  <rect x="320" y="35" width="24" height="30" fill="#2C3E50" filter="url(#shadow)"/>
+  <rect x="355" y="40" width="20" height="20" fill="#696969" filter="url(#shadow)"/>
+  <rect x="385" y="30" width="26" height="35" fill="#8B4513" filter="url(#shadow)"/>
+  <rect x="420" y="38" width="19" height="22" fill="#2C3E50" filter="url(#shadow)"/>
+
+  <!-- Residential areas (smaller buildings) -->
+  <rect x="25" y="280" width="15" height="18" fill="#F5DEB3" filter="url(#shadow)"/>
+  <rect x="50" y="285" width="12" height="15" fill="#DEB887" filter="url(#shadow)"/>
+  <rect x="70" y="275" width="18" height="20" fill="#F5DEB3" filter="url(#shadow)"/>
+  <rect x="95" y="290" width="14" height="16" fill="#DEB887" filter="url(#shadow)"/>
+
+  <rect x="350" y="270" width="16" height="19" fill="#F5DEB3" filter="url(#shadow)"/>
+  <rect x="375" y="280" width="13" height="17" fill="#DEB887" filter="url(#shadow)"/>
+  <rect x="395" y="275" width="17" height="18" fill="#F5DEB3" filter="url(#shadow)"/>
+  <rect x="420" y="285" width="15" height="14" fill="#DEB887" filter="url(#shadow)"/>
+
+  <!-- Street labels (like Google Maps) -->
+  <text x="250" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333">I-5</text>
+  <text x="250" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333">I-90</text>
+  <text x="120" y="15" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">15th Ave</text>
+  <text x="190" y="15" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">NE 45th St</text>
+  <text x="310" y="15" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Lake Union</text>
+  <text x="380" y="15" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">I-5 N</text>
+
+  <!-- Neighborhood labels -->
+  <text x="100" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">Capitol Hill</text>
+  <text x="300" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">Ballard</text>
+  <text x="200" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">Fremont</text>
+  <text x="400" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">Wallingford</text>
+
+  <!-- Google Maps-style corner attribution -->
+  <rect x="420" y="360" width="70" height="20" fill="rgba(255,255,255,0.9)" rx="2"/>
+  <text x="455" y="372" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#666">© Google Maps</text>
+</svg>

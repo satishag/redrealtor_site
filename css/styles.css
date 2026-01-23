@@ -802,6 +802,337 @@ img {
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
+/* Search Filters */
+.search-filters {
+    background: #f8f9fa;
+    padding: 20px 0;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.filters-bar {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-input-group {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 2px solid #e1e5e9;
+    border-radius: 50px;
+    overflow: hidden;
+    min-width: 300px;
+    flex: 1;
+    max-width: 400px;
+}
+
+.search-input {
+    flex: 1;
+    padding: 12px 16px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.search-btn {
+    background: #D92228;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.search-btn:hover {
+    background: #B81E23;
+}
+
+.filter-dropdowns {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filter-select {
+    padding: 10px 12px;
+    border: 2px solid #e1e5e9;
+    border-radius: 20px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    background: white;
+    cursor: pointer;
+    min-width: 120px;
+}
+
+.filter-select:focus {
+    outline: none;
+    border-color: #D92228;
+}
+
+/* Search Results Layout */
+.search-results {
+    min-height: calc(100vh - 200px);
+}
+
+.results-container {
+    display: flex;
+    min-height: 600px;
+}
+
+.results-listings {
+    flex: 1;
+    padding: 24px;
+    background: white;
+    overflow-y: auto;
+}
+
+.results-map {
+    flex: 1;
+    background: #f8f9fa;
+    position: sticky;
+    top: 120px;
+    height: calc(100vh - 160px);
+}
+
+.results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.results-header h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.sort-options {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+.sort-select {
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: 14px;
+    background: white;
+}
+
+/* Property Cards */
+.property-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.property-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid #e1e5e9;
+}
+
+.property-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.property-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.property-card:hover .property-image img {
+    transform: scale(1.05);
+}
+
+.property-status {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #D92228;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #666;
+}
+
+.favorite-btn:hover {
+    background: white;
+    color: #D92228;
+    transform: scale(1.1);
+}
+
+.property-info {
+    padding: 16px;
+}
+
+.property-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #D92228;
+    margin-bottom: 8px;
+}
+
+.property-details {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.property-address {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.property-agent {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Load More */
+.load-more {
+    text-align: center;
+    margin-top: 24px;
+    padding: 24px 0;
+}
+
+/* Map Styling */
+.map-container {
+    height: 100%;
+    padding: 16px;
+}
+
+.map-placeholder {
+    background: white;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.map-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.map-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.map-control-btn {
+    background: #f8f9fa;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #666;
+    transition: all 0.2s;
+}
+
+.map-control-btn:hover {
+    background: #D92228;
+    color: white;
+    border-color: #D92228;
+}
+
+.google-map-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.map-content {
+    position: relative;
+    height: calc(100% - 73px);
+}
+
+.map-pin {
+    position: absolute;
+    background: #D92228;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transform: translate(-50%, -100%);
+    white-space: nowrap;
+}
+
+.map-pin::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #D92228;
+}
+
 /* Main Content */
 .main-content {
     padding: 40px 0;
@@ -1402,6 +1733,11 @@ img {
     .footer-links {
         flex-wrap: wrap;
         justify-content: center;
+        gap: 16px;
+    }
+
+    .property-cards {
+        grid-template-columns: 1fr;
         gap: 16px;
     }
 }
